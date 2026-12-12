@@ -1,2 +1,2 @@
 # DPX-technology-website
-OFFICIAL DPX TECHNOLOGY w
+OFFICIAL DPX TECHNOLOGY website
